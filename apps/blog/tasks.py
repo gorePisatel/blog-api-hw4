@@ -1,12 +1,16 @@
+# Python modules
+import json
+import logging
+from datetime import timedelta
+
+# Django + Third Party modules 
 from celery import shared_task
 from django.core.cache import cache
 from django.utils import timezone
-from django.contrib.auth import get_user_model
-from datetime import timedelta
 import redis
-import json
-import logging
 
+# Project modules
+from django.contrib.auth import get_user_model
 from .models import Post, Comment
 from settings.conf import REDIS_URL, POSTS_CACHE_KEY_REGISTRY
 
